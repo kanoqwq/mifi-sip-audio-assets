@@ -2,6 +2,13 @@
 
 这里提供 [OpenWrt 蜂窝 SIP 网关](https://github.com/kanoqwq/mifi-sip-openwrt) 的 ARM64 音频模块归档。每套模块对应特定内核构建。归档内的 `BUILD.json` 记录依赖、加载顺序及文件校验值。
 
+> [!WARNING]
+> **合规使用与免责声明**
+>
+> 本仓库的音频模块和 DSP 固件仅可用于合法且已获授权的设备调试、开发或部署。严禁将这些资产用于诈骗、骚扰、非法外呼、未经授权接入通信系统，或非法监听、录制、截取及传播通信内容。
+>
+> 使用前请确认你有权操作目标设备，并核对模块与固件、内核及 ABI 的兼容性。涉及通话录音或其他通信内容时，应依法取得必要授权或同意，并妥善保护相关数据。使用者须遵守适用的法律法规，并对自己的部署和使用行为负责。
+
 ## 下载
 
 - [Pro · 6.12.94-u30pro-p1 · 11 个模块](https://github.com/kanoqwq/mifi-sip-audio-assets/releases/download/audio-r26/pro-audio-module-candidate-aarch64.tar.gz)
