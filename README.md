@@ -12,6 +12,10 @@
 ## 下载
 
 - [Pro · 6.12.94-u30pro-p1 · 11 个模块](https://github.com/kanoqwq/mifi-sip-audio-assets/releases/download/audio-r26/pro-audio-module-candidate-aarch64.tar.gz)
-- [MU300 · 7.2.8 · 29 个模块](https://github.com/kanoqwq/mifi-sip-audio-assets/releases/download/audio-r26/mu300-audio-module-candidate-aarch64.tar.gz)
+- [MU300 · 6.18.54 · 29 个模块及对应源码](https://github.com/kanoqwq/mifi-sip-audio-assets/releases/download/audio-r26/mu300-audio-modules-6.18.54-aarch64.tar.gz)
+- [MU300 · 7.2.8 · 29 个模块及对应源码](https://github.com/kanoqwq/mifi-sip-audio-assets/releases/download/audio-r26/mu300-audio-modules-7.2.8-aarch64.tar.gz)
+- [MU300 DSP · agdsp.bin](https://github.com/kanoqwq/mifi-sip-audio-assets/releases/download/audio-r26/agdsp.bin)
+
+MU300 用户先运行 `uname -r`，再选与所用固件内核 ABI 匹配的归档或 APK。
 
 归档包含模块和许可文本。MU300 归档同时包含已导入的驱动源码和来源记录。插件侧构建入口位于 [SIP 网关源码仓库](https://github.com/kanoqwq/mifi-sip-openwrt)，对应固件项目为 [Pro](https://github.com/kanoqwq/u30pro_openwrt) 和 [MU300](https://github.com/kanoqwq/mu300-linux)。归档通过离线完整性检查，实际音频功能需按目标固件验证。
